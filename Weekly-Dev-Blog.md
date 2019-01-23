@@ -1,3 +1,5 @@
-Welcome to the DS3_TeamProject wiki!
+# Milestone 1 - 
 
-test 1
+test
+
+# Milestone 2 - 
