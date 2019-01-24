@@ -10,6 +10,10 @@ This idea has been spoken about and we have and will make changes as we move for
 - Penguin (NA)
 - Arctic Hare (Find carrot from a snowman to attract the bunny)
 
-
+### The Forrest
+- Black bear (Find the bees hive)
+- Frog (Hidden in the environment)
+- Fox (NA)
+- Woodpecker (follow the holes in one of the trees)
 
 # Milestone 2 - 
