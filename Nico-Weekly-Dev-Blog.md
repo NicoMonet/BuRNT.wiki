@@ -2,6 +2,10 @@
 
 I was thinking of ideas that would interest a young audience and keep them interested in a subject. I thought of animals and how most kids want to know more about the other creatures that are on this planet. I then pictured the google earth VR globe used as a location or environment selector. The sphere would be in-front of the user and they would see section of the earth as environments they can select. Forest, tropical forest, oceans, deserts, North Pole and South Pole. I then saw the user select a location and then travel to a location with the surroundings that resembled the environment they chose. The user would be able to look around and clues would appear on screen or on a mobile device held by another person. the clues would be about how to spot animals in the surrounding area or how to get them to show themselves. The user would need to take a picture of the animal and would get it in his collection of discovered animals. At the main menu with the earth the user can also see a menu of all the animals they have taking a picture of. When the user selects the image of an animal they have not yet found it will give them a clue. if they select an animal they have discovered they can view it in 3D with their VR.
 
-This idea has been spoken about and we have and will make changes as we move forward. The ...
+This idea has been spoken about and we have and will make changes as we move forward. The current game will begin with two main environments, arctic and forest. The animals that will be present at the two locations have also been decided.
+
+### The Arctic
+- Polar bear (Appears when user finds a frozen fish)
+- Seal (The user observes a pile of rocks but one of them is a seal that turns over)
 
 # Milestone 2 - 
