@@ -1,0 +1,8 @@
+# Milestone 1 -
+The first milestone for our group was getting the project as a whole set up. We wanted to nail down the type of game, it's major features, how we will implement multiple users, and for the team who our project manager will be.
+
+The game gives users the options of visiting different environments. The goal is to locate the different animals that inhabit these different locations and take a picture. The game is multiplayer with a VR and mobile element. The user in control of the VR will look through the environments and look for the animals. In order to do so they must trigger their appearance through certain actions (i.e. to get rabbit to appear by finding carrot). The person on the mobile will have the ability to take pictures of the animals that will be put into a log book. This log book contains information about the animals. Before they are discovered there will be a silhouette figure of the animal and a description of how to get them to appear (“this animal likes carrots”). The goal is to work together to find and take a picture of all the animals, and in turn learn more about the animals and the environments in which they live. 
+
+Our team has taken this idea and come up with a general scope. We will be making 2 different environments (arctic and forest) with four animals per area. We also came up with the actions players will need to take in order to make the animals appear. 
+
+In terms of our teams organization we will continue to make good headway. We have selected Nico to be our project manager. And as the week progresses we will start determining some of the major tasks to be completed. 
