@@ -7,5 +7,9 @@ This idea has been spoken about and we have and will make changes as we move for
 ### The Arctic
 - Polar bear (Appears when user finds a frozen fish)
 - Seal (The user observes a pile of rocks but one of them is a seal that turns over)
+- Penguin (NA)
+- Arctic Hare (Find carrot from a snowman to attract the bunny)
+
+
 
 # Milestone 2 - 
