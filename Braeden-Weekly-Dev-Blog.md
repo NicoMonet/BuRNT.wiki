@@ -18,4 +18,7 @@ We discussed a bit about which biomes and animals we wanted. It is still open to
 * woodpecker
 
 # Milestone 2
-This week I started looking at reference images for low poly trees. I
+This week our team started looking at reference images for animals and environments, drawing some concepts, and starting to organize our ideas better. We have assigned all group members tasks and we have started researching and creating our assets. 
+
+The task I decided to take care of was to start modeling some of our environment assets. I took a look at some reference images online to get a better of how to model low poly trees and started modeling my own.
+![Referance Trees](https://media.blendernation.com/wp-content/uploads/2017/03/general-thumb.png)
