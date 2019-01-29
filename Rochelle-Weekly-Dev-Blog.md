@@ -19,3 +19,18 @@ Our next steps for this project is to begin working on concept art and UI design
 
 
 # Milestone 2 - 
+This past week our team has begun work on the concept sketches for our animals and environments. The work for concept sketches was split up based on who was 3D modeling certain animals, and Nico was assigned to general scenery concept sketches as the game was originally his idea. This will allow him to show the team exactly what he envisioned for the visuals, and so we can discuss them. 
+So far I have completed my concept sketches for the seal and the fox. I took this opportunity to familiarize myself with what kind of shapes are needed for these two animals. I plan on continuing to work on my other concept sketches in the next week and be done by the next milestone.
+
+![Fox](https://github.com/rochellemoore/IMD3901-A/blob/master/fox.png)
+![Seal](https://github.com/rochellemoore/IMD3901-A/blob/master/seal.png)
+
+I went and found many examples of different ways to 3D model the animals we want to include in our game, so that everyone is able to see different shapes and methods they can use. All these references have been placed in one document and made available to everyone on the team.
+
+![](https://github.com/rochellemoore/IMD3901-A/blob/master/ref1.png)
+![](https://github.com/rochellemoore/IMD3901-A/blob/master/ref2.png)
+
+We agreed to split up the work on environment modelling by having each member create a different kind of tree, group of rocks, bushes etc, so that we have more diversity in our scenery.
+We also worked to split up the general tasks of the project, such as coding, 3d modeling, UI design, and audio. I have also completed a final version of the team logo.
+
+![Logo](https://github.com/rochellemoore/IMD3901-A/blob/master/BURNT%20logo.png)
