@@ -18,4 +18,4 @@ We discussed a bit about which biomes and animals we wanted. It is still open to
 * woodpecker
 
 # Milestone 2
-www
+This week I started looking at reference images for low poly trees. I
