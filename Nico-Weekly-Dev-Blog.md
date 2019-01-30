@@ -23,8 +23,7 @@ The intro of the game will begin with a sphere with 2 locations that are brighte
 
 The Arctic environment will be made of rock mountains, icebergs, small water holes and ice boulders.
 The following sketch is a fast visual for the Arctic VR environment:
-
+![](https://i.imgur.com/9e8YQfF.jpg)
 
 The forest environment will be made of rocks, boulders, bushes, a small water stream and various types of trees.
 The following sketch is a fast visual for the forest VR environment:
-![sketch](https://imgur.com/b7fvVtC)
