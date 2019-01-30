@@ -20,5 +20,13 @@ We discussed a bit about which biomes and animals we wanted. It is still open to
 # Milestone 2
 This week our team started looking at reference images for animals and environments, drawing some concepts, and starting to organize our ideas better. We have assigned all group members tasks and we have started researching and creating our assets. 
 
-The task I decided to take care of was to start modeling some of our environment assets. I took a look at some reference images online to get a better of how to model low poly trees and started modeling my own.
+The task I decided to take care of was to start modeling some of our environment assets. I took a look at some reference images online to get a better of how to model low poly trees and started modeling my own. 
+
+Here is some of the references I looked at while modeling:
 ![Referance Trees](https://media.blendernation.com/wp-content/uploads/2017/03/general-thumb.png)
+![Reference Trees 2](https://img2.cgtrader.com/items/328419/22ec007239/low-poly-tree-pack-3d-model-low-poly-obj-fbx-c4d-stl-blend-dae.png)
+
+And here is the models I made:
+![](https://i.imgur.com/05Resi3.jpg)
+![](https://i.imgur.com/5z6ThPQ.jpg)
+![](https://i.imgur.com/k85vzLj.jpg)
