@@ -10,7 +10,7 @@ In terms of our teams organization we will continue to make good headway. We hav
 
 
 
-Milestone #2
+# Milestone #2
 
 Our second milestone included a lot of the developmental tasks related to the project. That includes research for art styles and some of the concept art.  Each group member was assigned a different asset to research and create concept art. I am responsible for the concept art of all the arctic animals, Rochelle for the forest animals, Nico for the layout of the environment and Braedon the assets within the environment (trees, plants, etc.)
 
