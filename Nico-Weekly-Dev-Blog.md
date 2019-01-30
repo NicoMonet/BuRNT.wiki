@@ -19,7 +19,7 @@ This idea has been spoken about and we have and will make changes as we move for
 # Milestone 2
 
 The intro of the game will begin with a sphere with 2 locations that are brighter then others. The user will be able to select one of the environments and visit them to discover the animals in set locations. We have not yet decided if the sphere will rotate of be still.
-![](https://imgur.com/a/IOUvRzN)
+![](https://imgur.com/zZAOfNR)
 
 The Arctic environment will be made of rock mountains, icebergs, small water holes and ice boulders.
 The following sketch is a fast visual for the Arctic VR environment:
