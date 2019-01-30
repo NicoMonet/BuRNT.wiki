@@ -16,13 +16,11 @@ Our second milestone included a lot of the developmental tasks related to the pr
 
 Due to illness during weeks end I was unable to make significant headway for the concept art, I did however research of each of the animals to get ideas of which art style would work best for our game. 
 
-Below are some of the examples found and complied by group members:
+Below are some of the examples found and compiled by group members:
 
-https://www.google.com/search?client=firefox-b-ab&biw=527&bih=530&tbm=isch&sa=1&ei=V_BQXIOEFam3jwSr_JzoAQ&q=penguin+3d+model+low+poly&oq=penguin+3d+model+low+poly&gs_l=img.3..0i8i30.23577.24332..24526...0.0..0.132.793.0j7......1....1..gws-wiz-img.......0i8i7i30.7gVtl7oGCDs#imgrc=LRBZ_YnWV-2r1M:
+(I am unable to link them within this blog post, but here is a link to the document that contains all the images)
 
-
-
-
+[Concept Research](https://docs.google.com/document/d/19eRKQ1t24wpp0leBBDeZnpXbC8FK_JTthbH5hzjJGJs/edit?usp=sharing)
 
 
 All the tasks have been set and each group member has a good idea of their responsibilities for the upcoming week. The next most important due date being the design document, which just needs revision before submission. 
