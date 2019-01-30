@@ -18,6 +18,9 @@ This idea has been spoken about and we have and will make changes as we move for
 
 # Milestone 2
 
+Group meeting
+In the meeting we discuses the roles we will be doing and what each one of the team members will be in charge of modeling in Maya. I will be modeling the bears for the two environments. I will also help model trees, rocks, bushes and icebergs. I was also the one that needs to sketch an idea of what the environment would look like as i am the one with the idea in my head.I am not the best at drawing and i would also like to have the visions of my team to be displayed in this project. I will keep sketching different angles of the environment because this is a VR game and I would like to try and display what i am thinking. team members also did research during the group meeting and we spoke of how we wanted the graphics in the game to be designed and created. Most members of the team like art although as that is not my strong suit I will be doing most of the programming.
+
 The intro of the game will begin with a sphere with 2 locations that are brighter then others. The user will be able to select one of the environments and visit them to discover the animals in set locations. We have not yet decided if the sphere will rotate of be still.
 ![](https://i.imgur.com/ge0nhNJ.jpg)
 
