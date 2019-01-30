@@ -16,4 +16,14 @@ This idea has been spoken about and we have and will make changes as we move for
 - Fox (NA)
 - Woodpecker (follow the holes in one of the trees)
 
-# Milestone 2 - 
+# Milestone 2
+
+The intro of the game will begin with a sphere with 2 locations that are brighter then others. The user will be able to select one of the environments and visit them to discover the animals in set locations. We have not yet decided if the sphere will rotate of be still.
+
+
+The Arctic environment will be made of rock mountains, icebergs, small water holes and ice boulders.
+The following sketch is a fast visual for the Arctic VR environment:
+
+
+The forest environment will be made of rocks, boulders, bushes, a small water stream and various types of trees.
+The following sketch is a fast visual for the forest VR environment:
