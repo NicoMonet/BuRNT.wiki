@@ -34,3 +34,15 @@ We agreed to split up the work on environment modelling by having each member cr
 We also worked to split up the general tasks of the project, such as coding, 3d modeling, UI design, and audio. I have also completed a final version of the team logo.
 
 ![Logo](https://github.com/rochellemoore/IMD3901-A/blob/master/BURNT%20logo.png)
+
+# Milestone 3-
+![Schedule](https://github.com/rochellemoore/IMD3901-A/blob/master/milestone3%20sched.png)
+This past sprint I worked on the beginning of modelling the seal and penguin for the arctic environments. Based on previous research on animals and forms, along with looking at what other people have done before to model these animals, I started building the animals from basic shapes. I also continued my concept art of the environments and animals, but have focused more so on beginning to model the animals.
+
+![penguin](https://github.com/rochellemoore/IMD3901-A/blob/master/PENGUIN.png)
+![seal](https://github.com/rochellemoore/IMD3901-A/blob/master/seal.png)
+
+In class our team worked on our design document, which made us really think about what direction we wanted our project to take. We had many discussions about controls, UI design possibilities, and game flow, as we needed our document to be consistent. This document also helped all of us get caught up to everyone's ideas, and we were able to clearly see what we wanted from each other in terms of work.
+
+In the next sprint I intend to continue 3d modelling the animals, and start 3d modeling some environment pieces/props.
+
