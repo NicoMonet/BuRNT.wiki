@@ -36,3 +36,11 @@ During this past week our team worked on the design document. This helped out te
 ![](https://i.imgur.com/y4cWEbD.png)
 ![](https://i.imgur.com/GmOLXsI.jpg)
 ![](https://i.imgur.com/VikX5gs.png)
+
+Using the various tree models I made during the last milestone, I made a test version of the forest biome we will have in the game to to get a better idea of our art direction, and to have something a little more polished to look at. On top of this I started making some of the assets for the arctic biome, specifically an igloo.
+![](https://i.imgur.com/zoM0rzc.jpg)
+![](https://i.imgur.com/LZnPOSi.jpg)
+![](https://i.imgur.com/ojEKwvK.jpg)
+![](https://i.imgur.com/745QSq4.jpg)
+![](https://i.imgur.com/Ehk2DKq.jpg)
+![](https://i.imgur.com/NYog5kd.jpg)
