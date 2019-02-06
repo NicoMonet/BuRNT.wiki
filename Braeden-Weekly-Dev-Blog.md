@@ -33,6 +33,6 @@ And here are the models I made:
 
 # Milestone 3
 During this past week our team worked on the design document. This helped out team solidify a lot more of our ideas and and get a clearer view on the direction the game is going. One thing we worked on was collaborating on some mock ups for out game's logo. Here are a few of the designs we came up with.
-![](https://imgur.com/GmOLXsI)
-![](https://imgur.com/VikX5gs)
-![](https://imgur.com/y4cWEbD)
+![](https://i.imgur.com/y4cWEbD.png)
+![](https://i.imgur.com/GmOLXsI.jpg)
+![](https://i.imgur.com/VikX5gs.png)
