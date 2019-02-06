@@ -34,5 +34,16 @@ The forest environment will be made of rocks, boulders, bushes, a small water st
 The following sketch is a fast visual for the forest VR environment:
 ![](https://i.imgur.com/b7fvVtC.jpg)
 
+# Milestone 3
 
+This week the group had a meeting on discord and used Facebook chat to communicate about the design document. We each got assigned a part of the document then reviewed it as a team. There is not much content to include as we are in the middle of development, modeling most of the animals and the environment for the game. We have assigned all the members specific task with more detail and hope to start putting animals in the environment in the next 2 weeks. I have started modeling the bear and have added a boat to the arctic seen as i was wondering, how would the user think they got there.
+
+The difficulty of meeting goals is the other multiple assignments we are working on and all the new content to take in for other classes. I am trying to make time for this project as our team scope is big and i would very much like to complete this game.
+
+I was glad the team got together and discused the project and we also completed the design document. The logo for the game was created by 2 team members and impute by the other two to confirm the design. I came up with the name "Animals and where to find them". I have been writing down ideas in one of the group chats and everyone on the team agreed on one. The modeling of the bear and other animals has started but is not yet completed.
+
+I spent around 7 hours working on modeling, research and creating the document although i would have liked to spend more time on the game I have been overwhelmed with assignments in my other courses. I spent most of the time writing and creating the document. The modeling was not hard as we have created a character in another class using Maya and i find it fun to do. I will be creating most of the programming side of the game and as it is still the beginning where the members who are stronger at art are working I will be spending more time working on the game latter in development.
+
+The beginning of the bear model version 6
+I have never created an animal and have tried a few ideas to get the model to a nice shape i would like the Bear have accurate or very similar features to the real animal. (not realistic as this will be a low-poly bear)
 ![](https://i.imgur.com/DEfBDW2.png)
