@@ -33,3 +33,6 @@ The following sketch is a fast visual for the Arctic VR environment:
 The forest environment will be made of rocks, boulders, bushes, a small water stream and various types of trees.
 The following sketch is a fast visual for the forest VR environment:
 ![](https://i.imgur.com/b7fvVtC.jpg)
+
+
+![](https://i.imgur.com/DEfBDW2.png)
