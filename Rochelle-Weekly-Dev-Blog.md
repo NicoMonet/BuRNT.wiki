@@ -1,4 +1,4 @@
-# Milestone 1 - 
+# Milestone 1
 Overview:
 For the first week of our project we have worked on deciding on a concept for our game. We plan on creating a VR experience of being in an outdoor environment and being able to discover different animals that would be found in that location.
 We plan on having the player need to trigger events for animals to appear. For example, summoning an arctic hare with a carrot from a snowman's face.
@@ -18,7 +18,7 @@ Our next steps for this project is to begin working on concept art and UI design
 
 
 
-# Milestone 2 - 
+# Milestone 2
 This past week our team has begun work on the concept sketches for our animals and environments. The work for concept sketches was split up based on who was 3D modeling certain animals, and Nico was assigned to general scenery concept sketches as the game was originally his idea. This will allow him to show the team exactly what he envisioned for the visuals, and so we can discuss them. 
 So far I have completed my concept sketches for the seal and the fox. I took this opportunity to familiarize myself with what kind of shapes are needed for these two animals. I plan on continuing to work on my other concept sketches in the next week and be done by the next milestone.
 
@@ -35,7 +35,7 @@ We also worked to split up the general tasks of the project, such as coding, 3d 
 
 ![Logo](https://github.com/rochellemoore/IMD3901-A/blob/master/BURNT%20logo.png)
 
-# Milestone 3-
+# Milestone 3
 ![Schedule](https://github.com/rochellemoore/IMD3901-A/blob/master/milestone3%20sched.png)
 This past sprint I worked on the beginning of modelling the seal and penguin for the arctic environments. Based on previous research on animals and forms, along with looking at what other people have done before to model these animals, I started building the animals from basic shapes. I also continued my concept art of the environments and animals, but have focused more so on beginning to model the animals.
 
