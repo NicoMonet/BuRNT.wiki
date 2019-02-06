@@ -25,3 +25,33 @@ Below are some of the examples found and compiled by group members:
 
 All the tasks have been set and each group member has a good idea of their responsibilities for the upcoming week. The next most important due date being the design document, which just needs revision before submission. 
 
+
+# Milestone #3
+
+**Overview**
+
+This week our groups main task was to complete the design document. This included assigning each member to a specific aspect of the document then reviewing together as a group. Our group has started the development phase of our project. Almost all the concept art has been completed and modelling has started on the animals and continued for the environment asset. Braedon and I also created the logo for the game.
+
+**Challenges**
+
+Many of the challenges were attributed to the team’s workload for the week. Because of other class assignments being due, we had less time to spend on the tasks we had set out for the week. For example, I had hoped to finish all the animal concept art, but unfortunately due to the time constraints still have a couple left to review. 
+
+**Successes**
+
+Successes for this week were the design document. Despite the heavy workload and me being ill (as such having to miss class) we completed it, and it turned out well! Another success was the some of the completed concept art for the animals. 
+
+**Hours spent**
+
+Around 5 hours were spent on tasks this week. Many were from the design document and its assets. As well as the concept art.
+
+**Media**
+
+Logo for the game:
+
+
+
+Screenshots of concept sketches:
+
+![](https://github.com/torihii/Photos/blob/master/Concept_frog.JPG)
+
+
