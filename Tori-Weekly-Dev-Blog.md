@@ -48,6 +48,7 @@ Around 5 hours were spent on tasks this week. Many were from the design document
 
 Logo for the game:
 
+![](https://github.com/torihii/Photos/blob/master/logo.jpg)
 
 
 Screenshots of concept sketches:
