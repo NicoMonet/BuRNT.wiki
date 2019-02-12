@@ -56,3 +56,28 @@ Screenshots of concept sketches:
 ![](https://github.com/torihii/Photos/blob/master/Concept_frog.JPG)
 
 
+# Milestone #4
+
+**Overview**
+This week our group continued to make headway on modeling.  Due to the other assignment for the class our team could not complete as many tasks as we set out to. We have made good progress on our two environments and the animals that inhabit them.  
+
+**Challenges**
+The main challenge was balancing the workload we had this week. Due to the assignment we had for this class and the others that had to be completed by the end of the week, there was not a lot of time spent on project tasks.  
+
+**Successes**
+This week we were able to continue progression of our environments. More completed assets were modeled as well as some animals including the seal and the frog. 
+
+**Hours Spent**
+Roughly 4-5 hours were spent on tasks this week.
+
+**Media**
+
+Images of the low poly frog:
+
+https://github.com/torihii/Photos/blob/master/frog_01.png
+
+https://github.com/torihii/Photos/blob/master/frog_02.png
+
+
+
+
