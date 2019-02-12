@@ -46,3 +46,13 @@ In class our team worked on our design document, which made us really think abou
 
 In the next sprint I intend to continue 3d modelling the animals, and start 3d modeling some environment pieces/props.
 
+#Milestone 4
+![scheduel](https://github.com/rochellemoore/IMD3901-A/blob/master/milestone4.png)
+
+This week I worked on creating 3D models for the seal and snowman. I also made the 3D models of the sticks and carrot objects, which are part on the snowman but will either appear elsewhere in the environment or will be used to attract animals. The 3d models for the snowman, carrot and sticks are completed, and each took approximately 3 hours in total. Unfortunately, the 3d model of the seal ran into some issues, and so more work will need to be done.
+
+![snowman](https://github.com/rochellemoore/IMD3901-A/blob/master/snowman3d.png)
+
+Our team has also been working on our alpha presentations for this Friday. We have been planning out the points we will be making and the pitch for our game, in order to make the audience excited about the final product. We have been discussing what graphics to show, and have been working towards having some completed looking graphics to give the audience an idea of what our final game will look like.
+In the following week, which will be reading week, I plan to continue working on the 3d models and complete their UV mapping. I will then move on to other animals and objects that I am responsible for creating. I plan on starting the fox 3d model and hopefully finish the UV mapping for it as well.
+
