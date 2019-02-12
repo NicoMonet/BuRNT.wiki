@@ -74,9 +74,9 @@ Roughly 4-5 hours were spent on tasks this week.
 
 Images of the low poly frog:
 
-https://github.com/torihii/Photos/blob/master/frog_01.png
+![](https://github.com/torihii/Photos/blob/master/frog_02.png)
 
-https://github.com/torihii/Photos/blob/master/frog_02.png
+![](https://github.com/torihii/Photos/blob/master/frog_01.png)
 
 
 
