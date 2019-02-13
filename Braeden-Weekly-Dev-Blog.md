@@ -48,3 +48,5 @@ Using the various tree models I made during the last milestone, I made a test ve
 Next week I will be focusing on UV mapping and texturing the models I have made. If everything is going smoothly I would also like to model some more of the assets for the arctic biome.
 
 Hours This week:     9.5
+
+# Milestone 3
