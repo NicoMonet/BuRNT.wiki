@@ -49,4 +49,9 @@ Next week I will be focusing on UV mapping and texturing the models I have made.
 
 Hours This week:     9.5
 
-# Milestone 3
+# Milestone 4
+This week has been a really busy week for our group. Aside from working on other class assignments and studying for midterms, our team has continued to work on modeling, and start working on the code. This week I was able to UV and texture all of the assets made for the forest environment.
+![](https://i.imgur.com/jwvd30v.jpg)
+Next week I would like to focus on making more models for the arctic environment.
+
+Hours this week:     5
