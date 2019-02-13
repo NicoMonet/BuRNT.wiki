@@ -54,10 +54,10 @@ This week the teamwork on the modelling and I started to use code from sources a
 The difficulty I had was running node.js, and I spent (wasted) time trying to fix some issues. I also need to manage my time with my other classes, studying for Midterm, working on projects and working on this project a little better.
 
 This week I was able to find more sources to help me with how I will be programming the game and use as inspiration.
-Minecraft VR (in a way)
-- https://glitch.com/~aframe-aincraft
+Minecraft VR (in a way) 
+- [Link](https://glitch.com/~aframe-aincraft)
 
 Multiplayer (if the browser is open on two devices you can see the other person and where they are looking)
-- https://glitch.com/~networked-aframe?fbclid=IwAR2GNet6c_SMGVi95IwUYkJ7NXCnhfI1SXDJas3HKYRpQBvtruly9w_Ta8w
+- [Link](https://glitch.com/~networked-aframe?fbclid=IwAR2GNet6c_SMGVi95IwUYkJ7NXCnhfI1SXDJas3HKYRpQBvtruly9w_Ta8w)
 
 I have spent around 6 hours working on the project doing research, starting the code and refining the bear low poly model.
