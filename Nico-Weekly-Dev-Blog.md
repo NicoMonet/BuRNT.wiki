@@ -47,3 +47,17 @@ I spent around 7 hours working on modeling, research and creating the document a
 The beginning of the bear model version 6
 I have never created an animal and have tried a few ideas to get the model to a nice shape i would like the Bear have accurate or very similar features to the real animal. (not realistic as this will be a low-poly bear)
 ![](https://i.imgur.com/DEfBDW2.png)
+
+# Milestone 4
+This week the teamwork on the modelling and I started to use code from sources and understand how it works to implement into our project code. I did not get as much modelling done as I was focused on my two upcoming exams and the projects we had recently given in. The team has spent time working on the alpha presentation that will be due this upcoming Friday. We have spoken about our general idea and how we will proceed during the presentation. We spoke about creating a pitch for the game and what would be the key points to mention as we would like to attract our audience. The two environments are progressing well as are the animals that will be placed in the two locations.
+
+The difficulty I had was running node.js, and I spent (wasted) time trying to fix some issues. I also need to manage my time with my other classes, studying for Midterm, working on projects and working on this project a little better.
+
+This week I was able to find more sources to help me with how I will be programming the game and use as inspiration.
+Minecraft VR (in a way)
+- https://glitch.com/~aframe-aincraft
+
+Multiplayer (if the browser is open on two devices you can see the other person and where they are looking)
+- https://glitch.com/~networked-aframe?fbclid=IwAR2GNet6c_SMGVi95IwUYkJ7NXCnhfI1SXDJas3HKYRpQBvtruly9w_Ta8w
+
+I have spent around 6 hours working on the project doing research, starting the code and refining the bear low poly model.
