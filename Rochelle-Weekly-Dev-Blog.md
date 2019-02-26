@@ -46,7 +46,7 @@ In class our team worked on our design document, which made us really think abou
 
 In the next sprint I intend to continue 3d modelling the animals, and start 3d modeling some environment pieces/props.
 
-#Milestone 4
+# Milestone 4
 ![scheduel](https://github.com/rochellemoore/IMD3901-A/blob/master/milestone4.png)
 
 This week I worked on creating 3D models for the seal and snowman. I also made the 3D models of the sticks and carrot objects, which are part on the snowman but will either appear elsewhere in the environment or will be used to attract animals. The 3d models for the snowman, carrot and sticks are completed, and each took approximately 3 hours in total. Unfortunately, the 3d model of the seal ran into some issues, and so more work will need to be done.
@@ -56,3 +56,15 @@ This week I worked on creating 3D models for the seal and snowman. I also made t
 Our team has also been working on our alpha presentations for this Friday. We have been planning out the points we will be making and the pitch for our game, in order to make the audience excited about the final product. We have been discussing what graphics to show, and have been working towards having some completed looking graphics to give the audience an idea of what our final game will look like.
 In the following week, which will be reading week, I plan to continue working on the 3d models and complete their UV mapping. I will then move on to other animals and objects that I am responsible for creating. I plan on starting the fox 3d model and hopefully finish the UV mapping for it as well.
 
+# Milestone 5
+This past week was reading week, so while working on assignments and studying I worked more on the 3d models for animals. I started to create the fox 3d model and I UV mapped the seal.  
+
+![sched](https://github.com/rochellemoore/IMD3901-A/blob/master/milestone5.png)
+
+For the fox model I started by creating basic shapes and then proceeded to shape it into a fox silhouette. I began with the torso, and then created the back legs for the fox, as these features are very important in making sure the model is balanced. I used copies of the back legs to create the front legs, and then modified them as the front legs are often slimmer. The final piece I constructed was the head, which was difficult as it was very angular and needed to be as accurate as possible. This is because I did not want the model to be mistaken for a wolf or dog.
+
+![fox](https://github.com/rochellemoore/IMD3901-A/blob/master/foxyboy.png)
+
+For the seal model, while UV mapping, I wanted to add a speckled appearance to the fur, as to not make it a flat colour all around. I added layer upon layer of different patterns at different levels of opacity to create the effect I wanted. I had trouble with placing the eyes on the seal UV map, as I did not want them to become warped or be too far apart or too close. It took my a few tries before I created a final product I was happy with.
+
+![sealUV](https://github.com/rochellemoore/IMD3901-A/blob/master/sealUVed.png)
