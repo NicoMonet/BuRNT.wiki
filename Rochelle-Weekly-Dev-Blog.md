@@ -65,6 +65,6 @@ For the fox model I started by creating basic shapes and then proceeded to shape
 
 ![fox](https://github.com/rochellemoore/IMD3901-A/blob/master/foxyboy.png)
 
-For the seal model, while UV mapping, I wanted to add a speckled appearance to the fur, as to not make it a flat colour all around. I added layer upon layer of different patterns at different levels of opacity to create the effect I wanted. I had trouble with placing the eyes on the seal UV map, as I did not want them to become warped or be too far apart or too close. It took my a few tries before I created a final product I was happy with.
+For the seal model, while UV mapping, I wanted to add a speckled appearance to the fur, as to not make it a flat colour all around. I added layer upon layer of different patterns at different levels of opacity to create the effect I wanted. I had trouble with placing the eyes on the seal UV map, as I did not want them to become warped or be too far apart or too close. It took me a few tries before I created a final product I was happy with.
 
 ![sealUV](https://github.com/rochellemoore/IMD3901-A/blob/master/sealUVed.png)
