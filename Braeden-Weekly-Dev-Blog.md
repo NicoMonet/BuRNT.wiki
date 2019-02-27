@@ -59,6 +59,8 @@ Hours this week:     5
 # Milestone 5
 This past reading week was really busy. We were swamped with other projects and studying for a midterm. Accounting for the amount of work we had I decided that I was going to try and get one model done for out game. The model I did was out Arctic hare model. I sculpted it in sculptris, and then brought it over to maya to make it low Poly, UV map it, and texture it. A picture of the model can be found below.
 
+![](https://i.imgur.com/fgK0MA9.jpg)
+
 Next week I would I am going to start helping Nico with the coding side of the project. I would like to start figuring out the code for the main menu's of the game. If I have time I would also like to start working on my second animal model.
 
 Hours this week:     5
