@@ -82,8 +82,9 @@ Images of the low poly frog:
 # Milestone #5
 
 **Overview**
-This week due to reading week and a fair amount of assignments unfortunately not a  lot of time was spent of the tasks this week. However, class time did allow me to continue modeling and finish texturing the frog model I have been working on. 
-Challenges
+This week due to reading week and a fair amount of assignments due, unfortunately not a  lot of time was spent of the tasks this week. However, class time did allow me to continue modeling and finish texturing the frog model I have been working on. 
+
+**Challenges**
 Challenges for the week were attributed to time. Due to the busyness of reading week, and assignments from other classes being due in the same time frame it was difficult to make time for the tasks for the week. 
 
 **Successes**
