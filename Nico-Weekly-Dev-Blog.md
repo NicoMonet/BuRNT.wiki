@@ -65,6 +65,7 @@ I have spent around 6 hours working on the project doing research, starting the 
 # Milestone 5
 This past week was reading week and i had set myself to create more of the coding aspect and learn more about multiplayer and different ways to create interesting interactions in virtual reality. A down side is i do not have easy access to a Oculus Rift VR head set. I was able to find resources to follow but i was unable to implement the changes on the current projects as i was focused on the 3 upcoming assignment worth 10 present each and a information loaded midterm. I was able to look over the code and create a loop for the trees looking back at how we created the tree generator. I would like to refine my generator and make it so it is not random as i would like to have animals in designated areas and I don't want a tree to appear inside the animal. I worked very little on my part of the modeling and i must get going on that aspect of the project for my tasks.
 
-I currently don't have any media to show. I will be updating my images of the forest scene and the Arctic scene as they are off to a simple and clear start. I will also be posting a new bear model i have been working on.
+![Arctic_environment_img_v1](https://i.imgur.com/esDbVtI.png)
+I currently don't have much media to show. I will be updating my images of the forest scene and the Arctic scene as they are off to a simple and clear start. I will also be posting a new bear model i have been working on.
 
 I have spent about 5 to 7 hours working on the project but my mind was focused on all the material for the midterm and the other 3 assignment we need to complete before the end of this week.
