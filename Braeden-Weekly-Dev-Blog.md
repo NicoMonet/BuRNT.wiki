@@ -55,3 +55,6 @@ This week has been a really busy week for our group. Aside from working on other
 Next week I would like to focus on making more models for the arctic environment.
 
 Hours this week:     5
+
+# Milestone 5
+This past reading week was really busy. We were swamped with other projects and studying for a midterm. Accounting for the amount of work we had I decided that I was going to try and get one model done for out game. The model I did was out Arctic hare model. I sculpted it in sculptris, and then brought it over to maya to make it low Poly, UV map it, and texture it. A picture of the model can be found below.
