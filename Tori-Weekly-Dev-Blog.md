@@ -94,4 +94,16 @@ Despite the time constraints I was able to complete UV mapping and texturing for
 Hours spent on tasks this week were roughly 3-4.
 
 
+# Milestone #6
 
+**Overview**
+This week our group focused on coding and assets. We made good headway with our forest environment and almost all assets are completed for it. I continued creating animals and assets, creating a few environment assets and starting work on the next animal, the woodpecker. 
+
+**Challenges**
+Time allotment is a continual challenge we seem to have. Making sure we allow the time to complete the sprint for each week. I did not get to finish modelling by this next class, but my hope is to have it done by the weeks end. 
+
+**Successes**
+I have made a good start with the model of the woodpecker, concept sheet for it has proved helpful for modelling.
+
+**Hours Spent**
+5-6 hours were spent this week 
