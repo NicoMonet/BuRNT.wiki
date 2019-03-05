@@ -68,3 +68,13 @@ For the fox model I started by creating basic shapes and then proceeded to shape
 For the seal model, while UV mapping, I wanted to add a speckled appearance to the fur, as to not make it a flat colour all around. I added layer upon layer of different patterns at different levels of opacity to create the effect I wanted. I had trouble with placing the eyes on the seal UV map, as I did not want them to become warped or be too far apart or too close. It took me a few tries before I created a final product I was happy with.
 
 ![sealUV](https://github.com/rochellemoore/IMD3901-A/blob/master/sealUVed.png)
+# Milestone 6
+![sched6](https://github.com/rochellemoore/IMD3901-A/blob/master/week%206.png)
+
+This past week I worked on some environment pieces for our game.
+I made and completed both the model and UV map for a bush that can be generated throughout the forest environment. I started with a cube and then distorted it to create a cone like shape. I stacked copies of it on top of itself to create a layered effect. I then made it low poly and added low poly spheres for berries.
+
+![bush](https://github.com/rochellemoore/IMD3901-A/blob/master/bush.png)
+
+
+Our team also spoke about what our next steps should be in terms of what objects we want to priorities, what parts of the code we should start, and what our schedule is looking like for the next sprint.
