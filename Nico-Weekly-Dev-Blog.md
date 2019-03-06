@@ -75,3 +75,5 @@ I have spent about 5 to 7 hours working on the project but my mind was focused o
 The past few days I have been working on the programming for the Oculus Rift headset. it has been difficult to test and to learn about how to program with the Oculus Rift and VR therefore I have been focusing on the interaction between the mobile device and a desktop. I have found a way to identify if the user is using a mobile device or a computer and I have been learning about the code in Aframe. I looked at how to remove and add elements to enhance the load time and the user's experience preventing lag when looking around. I am still trying to figure out how to get the mobile device to follow the person using the computers point of view.
 
 My next important goal is to create a way to save images when the user on the phone presses a button it will take a picture of what the person on the desktop was looking at.
+
+I have spent about 3 hours working on the project. Personally i think i need to spend more time on this assignment and take off some of my time spent doing work in the other courses. 
