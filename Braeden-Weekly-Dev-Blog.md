@@ -66,4 +66,4 @@ Next week I would I am going to start helping Nico with the coding side of the p
 Hours this week:     5
 
 
-![](https://imgur.com/a/VmfK2vp)
+![](https://https://i.imgur.com/TWoUgjP.jpg)
