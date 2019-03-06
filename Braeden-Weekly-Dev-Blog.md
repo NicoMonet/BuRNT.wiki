@@ -64,3 +64,6 @@ This past reading week was really busy. We were swamped with other projects and 
 Next week I would I am going to start helping Nico with the coding side of the project. I would like to start figuring out the code for the main menu's of the game. If I have time I would also like to start working on my second animal model.
 
 Hours this week:     5
+
+
+![](https://imgur.com/a/VmfK2vp)
