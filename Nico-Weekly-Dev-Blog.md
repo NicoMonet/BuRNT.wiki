@@ -69,3 +69,9 @@ This past week was reading week and i had set myself to create more of the codin
 I currently don't have much media to show. I will be updating my images of the forest scene and the Arctic scene in VR as soon as i can as they are off to a simple and clear start. I will also be posting a new bear model i have been working on.
 
 I have spent about 5 to 7 hours working on the project but my mind was focused on all the material for the midterm and the other 3 assignment we need to complete before the end of this week.
+
+# Milestone 6
+
+The past few days I have been working on the programming for the Oculus Rift headset. it has been difficult to test and to learn about how to program with the Oculus Rift and VR therefore I have been focusing on the interaction between the mobile device and a desktop. I have found a way to identify if the user is using a mobile device or a computer and I have been learning about the code in Aframe. I looked at how to remove and add elements to enhance the load time and the user's experience preventing lag when looking around. I am still trying to figure out how to get the mobile device to follow the person using the computers point of view.
+
+My next important goal is to create a way to save images when the user on the phone presses a button it will take a picture of what the person on the desktop was looking at.
