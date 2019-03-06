@@ -67,4 +67,4 @@ Hours this week:     5
 
 # Milestone 6
 This week I hoped to start working on the code with Nico. I did not end up doing this as I didn't get a chance to sit down with Nico and focus on which parts of the code each of us would be writing. Instead I worked more on models. I UV mapped and textured the igloo as well as the Arctic Hare. I also managed to 3D model, UV map and texture the Penguin whish is the last animal model that I was tasked to make.
-![](https://https://i.imgur.com/TWoUgjP.jpg)
+![](https://https://https://i.imgur.com/TWoUgjP.jpg)
