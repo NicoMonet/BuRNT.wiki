@@ -66,5 +66,9 @@ Next week I would I am going to start helping Nico with the coding side of the p
 Hours this week:     5
 
 # Milestone 6
-This week I hoped to start working on the code with Nico. I did not end up doing this as I didn't get a chance to sit down with Nico and focus on which parts of the code each of us would be writing. Instead I worked more on models. I UV mapped and textured the igloo as well as the Arctic Hare. I also managed to 3D model, UV map and texture the Penguin whish is the last animal model that I was tasked to make.
+This week I hoped to start working on the code with Nico. I did not end up doing this as I didn't get a chance to sit down with Nico and focus on which parts of the code each of us would be writing. Instead I worked more on models. I UV mapped and textured the igloo as well as the Arctic Hare. I also managed to 3D model, UV map and texture the Penguin which is the last animal model that I was tasked to make.
 ![](https://i.imgur.com/TWoUgjP.jpg)
+
+Next week I would like to take the chance to meet with Nico and discuss how we are going to split up the coding. A lot of our assets are modeled now but I would also like to help finish up on the last few models that are left.
+
+Hours this week:     11
