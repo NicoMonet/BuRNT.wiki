@@ -78,3 +78,16 @@ I made and completed both the model and UV map for a bush that can be generated 
 
 
 Our team also spoke about what our next steps should be in terms of what objects we want to priorities, what parts of the code we should start, and what our schedule is looking like for the next sprint.
+# Milestone 7
+
+![sched](https://github.com/rochellemoore/IMD3901-A/blob/master/week7.png)
+
+This week I worked on more 3D modeling and completing the UV maps for those models.
+I was able to start and complete the models and UV maps for the iceberg, the snowman, the carrot, the sticks, and the fox. 
+
+![snowmandone](https://github.com/rochellemoore/IMD3901-A/blob/master/snowman-done.png)
+![icebergdone](https://github.com/rochellemoore/IMD3901-A/blob/master/iceberg-done.png)
+![foxdone](https://github.com/rochellemoore/IMD3901-A/blob/master/fox-done.png)
+![carrotdone](https://github.com/rochellemoore/IMD3901-A/blob/master/carrot-done.png)
+
+In this next week I plan to continue on the environment models so we have a populated scene for our beta presentation. 
