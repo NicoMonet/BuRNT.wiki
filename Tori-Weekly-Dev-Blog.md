@@ -107,3 +107,24 @@ I have made a good start with the model of the woodpecker, concept sheet for it 
 
 **Hours Spent**
 5-6 hours were spent this week 
+
+# Milestone #7
+
+**Overview**
+This week our group continued our efforts on coding and asset completion. I focused on more environmental assets. I also completed an object that will be used to trigger an event. Now that it is modeled we can try and test the event trigger code. 
+
+**Challenges**
+I find modeling foliage to be one of the more difficult things for me. Despite it being straightforward I was unsatisfied with how every bush/tree I made turned out. 
+
+**Successes**
+Despite my foliage not turning out great I found other assets I made such as the fish did. I think the model and it's texture turned out well!
+
+**Hours Spent**
+5-6 hours were spent this week 
+
+**Media**
+
+Model of fish
+
+![](https://github.com/torihii/Photos/blob/master/fish1.PNG)
+![](https://github.com/torihii/Photos/blob/master/fish2.PNG)
