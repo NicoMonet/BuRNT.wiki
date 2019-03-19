@@ -78,3 +78,5 @@ This week was the week of our beta presentations. In preparation for the present
 
 Here are the high quality renders from the presentation:
 ![](https://i.imgur.com/X2pu2lJ.jpg)
+![](https://i.imgur.com/hwzXeFn.jpg)![](https://i.imgur.com/T3Ee7Rn.jpg)
+![](https://i.imgur.com/jGEVh1D.jpg)
