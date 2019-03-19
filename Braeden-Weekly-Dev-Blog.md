@@ -80,3 +80,7 @@ Here are the high quality renders from the presentation:
 ![](https://i.imgur.com/X2pu2lJ.jpg)
 ![](https://i.imgur.com/hwzXeFn.jpg)![](https://i.imgur.com/T3Ee7Rn.jpg)
 ![](https://i.imgur.com/jGEVh1D.jpg)
+
+Next week we are going full force into the coding for the final game. We need to set up a meeting to divide the tasks up between the four of us. I would like to get the scene more optimized so it runs smoother.
+
+Hours this week:     12
