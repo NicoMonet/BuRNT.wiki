@@ -91,3 +91,11 @@ I was able to start and complete the models and UV maps for the iceberg, the sno
 ![carrotdone](https://github.com/rochellemoore/IMD3901-A/blob/master/carrot-done.png)
 
 In this next week I plan to continue on the environment models so we have a populated scene for our beta presentation. 
+# Milestone 8
+![schedule week 8](https://github.com/rochellemoore/IMD3901-A/blob/master/sched.png)
+
+This past week I have worked on preparing for the beta presentation and learning more about code.
+For the beta presentation I worked with everyone to create the powerpoint and divide the work of who would be discussing what aspect. We worked to write the content for our presentation and then each wrote our own notes on points we wanted to cover in our own sections.
+As a team we have decided to have all members working on the code for our game as our scope was larger than anticipated. And so this past week I have taken to researching code and methods based off of what we need. It has been difficult as I need to catch up with the progress that Nico and Braeden have made, but over this past week I feel I have gained some knowledge on what to do.
+I ran into some challenges this past week as my uncle passed away, and so I needed to balance the time required for ceremonies and visitations with my work. 
+This next sprint I plan to start working on the code for our project so we may start making more progress on our game.
