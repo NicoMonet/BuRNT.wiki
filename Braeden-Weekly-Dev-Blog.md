@@ -72,3 +72,9 @@ This week I hoped to start working on the code with Nico. I did not end up doing
 Next week I would like to take the chance to meet with Nico and discuss how we are going to split up the coding. A lot of our assets are modeled now but I would also like to help finish up on the last few models that are left.
 
 Hours this week:     11
+
+# Milestone 8
+This week was the week of our beta presentations. In preparation for the presentation I Went through all of my assets and rendered high quality images of them to be showcased. This week we also talked more about how we are going to move forward with out project towards final presentations. We discussed cutting the second biome, removing some of the more complex interactions and moving all efforts over the the coding so we have something solid by the end.
+
+Here are the high quality renders from the presentation:
+![](https://i.imgur.com/X2pu2lJ.jpg)
