@@ -76,4 +76,11 @@ The past few days I have been working on the programming for the Oculus Rift hea
 
 My next important goal is to create a way to save images when the user on the phone presses a button it will take a picture of what the person on the desktop was looking at.
 
-I have spent about 3 hours working on the project. Personally i think i need to spend more time on this assignment and take off some of my time spent doing work in the other courses. 
+I have spent about 3 hours working on the project. Personally i think i need to spend more time on this assignment and take off some of my time spent doing work in the other courses.
+
+# Milestone 8
+The past week I have done the best of my abilities to work on this project and place all the current models into our forest environment. I am aware I need to start doing more work for this course and make it one of my priorities. I was able to help with the power point and go to class even if i was struggling with personal health issues.
+
+I have been to the hospital for testing and I have a bladder infection causing me to have more trouble focus and organizing my work load. I am currently taking antibiotics and doing the best i can to work on our multiple assignments for the program.
+
+Hours spent: I have spent 2-3 hours plasing all the models together and now we (myself and the group) MUST start working on user interactions.
