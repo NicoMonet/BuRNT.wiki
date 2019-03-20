@@ -128,3 +128,22 @@ Model of fish
 
 ![](https://github.com/torihii/Photos/blob/master/fish1.PNG)
 ![](https://github.com/torihii/Photos/blob/master/fish2.PNG)
+
+# Milestone #8
+
+**Overview**
+This week our group continued our efforts on coding and design aspects for the game. This included some sound design, UI and animal sketches. We also spent the week preparing for the beta presentation. 
+
+**Challenges**
+One of the bigger challenges was debugging some of our code. We had issues making the textures on our models appear in the 3D environment. 
+
+**Successes**
+A lot of design work was completed. We were able to find some well fitting music for the two environments, and we made good headway with some of the design aspects. 
+
+**Hours Spent**
+5-7 hours were spent this week 
+
+**Media**
+Initial design (subject to change) of the logbook UI, also includes image of frog animal. All other drawings will follow similar style 
+
+![](https://github.com/torihii/Photos/blob/master/logbook1.png)
