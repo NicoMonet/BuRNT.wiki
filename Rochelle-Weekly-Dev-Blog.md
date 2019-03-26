@@ -99,3 +99,10 @@ For the beta presentation I worked with everyone to create the powerpoint and di
 As a team we have decided to have all members working on the code for our game as our scope was larger than anticipated. And so this past week I have taken to researching code and methods based off of what we need. It has been difficult as I need to catch up with the progress that Nico and Braeden have made, but over this past week I feel I have gained some knowledge on what to do.
 I ran into some challenges this past week as my uncle passed away, and so I needed to balance the time required for ceremonies and visitations with my work. 
 This next sprint I plan to start working on the code for our project so we may start making more progress on our game.
+# Milestone 9
+![week 9](https://github.com/rochellemoore/IMD3901-A/blob/master/week8.png)
+
+This past week, most of my time was spent working on the assignment for IMD3901. Besides from that I spent some time remaking a few textures for the animals, as the mtl files were not functioning as expected. 
+Some challenges I ran into with the re-texturing is putting all the textures for one model on the same sheet, as this is something I struggle to do in 3d modeling. 
+Some successes I’ve run into have been being able to organize my files and keep my team up to date with the progress that's been made, despite needing to take time to do assignment 3.
+This next sprint I plan to continue fixing the textures and to start assisting on the code so we are able to meet our final deadline.
