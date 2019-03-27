@@ -84,3 +84,10 @@ Here are the high quality renders from the presentation:
 Next week we are going full force into the coding for the final game. We need to set up a meeting to divide the tasks up between the four of us. I would like to get the scene more optimized so it runs smoother.
 
 Hours this week:     12
+
+# Milestone 9
+No work was done towards the term project this week as I spent the while week working on the assignment for this class.
+
+Next week we are going full force into the coding for the final game. I had a meeting with my group members and I assigned tasks for everybody to do. The goal at the moments is still achievable if we all work on the assignment.
+
+Hours this week:     0 
