@@ -106,3 +106,16 @@ This past week, most of my time was spent working on the assignment for IMD3901.
 Some challenges I ran into with the re-texturing is putting all the textures for one model on the same sheet, as this is something I struggle to do in 3d modeling. 
 Some successes I’ve run into have been being able to organize my files and keep my team up to date with the progress that's been made, despite needing to take time to do assignment 3.
 This next sprint I plan to continue fixing the textures and to start assisting on the code so we are able to meet our final deadline.
+# Milestone 10
+![week10](https://github.com/rochellemoore/IMD3901-A/blob/master/week10.png)
+This past week I worked on fixing some of the UV maps for the fox, bushes,branches, etc. I also worked on designing the logbook feature.
+We ran into issues with the UVs for a number of our models and needed to remake a few into png versions, and so approximately 3 hours was spent on my end rearranging and fixing UVs. 
+
+I also designed the visuals for the logbook this past week, going with a few of the original ideas that were made for the beta presentation. The logbook was made to look similar to an explorers journal, with light brown pages and elements that seem like they were added in by the author, sch as the pictures of animals taped in.
+For the background I decided that since we have decided to only have the forest environment, I would create a simple but jungle-like image. I feel the blues and greens work well with the brown of the book to keep an earth toned theme. 
+
+![logbook](https://github.com/rochellemoore/IMD3901-A/blob/master/logbooklayout.png)
+
+Some issues I ran into this week were the UV maps mas even when we fixed them and created png versions, some maps were not being applied correctly and we needed to find solutions to this issue. Some UVs have been figured out but others are still being looked into.
+Some achievements I made this week was completing the logbook design so that we could start coding the interactions of it.
+This next sprint I plan on helping the team by creating any more small assets we realize we need and helping to finalize our product.
