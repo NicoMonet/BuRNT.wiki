@@ -84,3 +84,19 @@ The past week I have done the best of my abilities to work on this project and p
 I have been to the hospital for testing and I have a bladder infection causing me to have more trouble focus and organizing my work load. I am currently taking antibiotics and doing the best i can to work on our multiple assignments for the program.
 
 Hours spent: I have spent 2-3 hours plasing all the models together and now we (myself and the group) MUST start working on user interactions.
+
+# Milestone 10
+This week I have worked on optimizing the code and the environment to load smoothly on the computer with a low amount of polygons. I created the a single file in Maya combining all the objects into one OBJ to allow everything to be loaded at the beginning of the game. I re UV mapped some elements and models for the environment, then batch textured all the model into one file to be the texture for the one environment obj on the web VR. I created a small grass model to be added to the water creating a nicer atmosphere of the forest.
+
+The challenges I faced working on my VR project include, working on another 3D computer Graphics programming assignment, my personal health issue (bladder infection and pain) and catching up on my lack of sleep from the week before. I was able to complete a lot in the time being and create a clean, fast, and working environment for the forest. The next step would be to add the animals although there is an issue with some of the animals. 
+
+![](https://i.imgur.com/xobB4PN.png)
+![](https://i.imgur.com/PRZQ5v5.png)
+
+![](https://i.imgur.com/JIfXq0t.png)
+![](https://i.imgur.com/4GlFKrK.png)
+![](https://i.imgur.com/ItvnwD0.png)
+![](https://i.imgur.com/nn500Pb.png)
+
+I have spent about 5 to 7 hours working on these tasks this week. I would like to connect the interaction code to the modeling program for the upcoming people.
+
