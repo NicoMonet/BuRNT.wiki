@@ -95,6 +95,8 @@ Hours this week:     0
 # Milestone 10
 This week was a huge week for me for programming. Through the week I got all of the code done for the interaction with the animals, as well as all the code done for the log book on mobile. Right now I have the animals in a testing world while Nico finishes up the environment, but you can walk up to each animal and press E to "find" them. Once the player does this it updates an array of Boolean values that are stored in the app.js file. From there I update the logbook to fill in the information from which animals have been found.
 
+![](https://i.imgur.com/SJwUBJz.jpg)
+
 Next week I have a lot of polishing to do with the code talked about above. I need to put in the proper assets and descriptions for the animals once I get them from Tori. We are ready to integrate the animal interaction code into the environment so that needs to be done next week. The last thing I would like to do is add in some animal sounds when the animals are interacted with.
 
 Hours this week:     20
