@@ -97,8 +97,8 @@ This week was a huge week for me for programming. Through the week I got all of 
 
 ![](https://i.imgur.com/SJwUBJz.jpg)
 ![](https://i.imgur.com/VyD2SuO.jpg)
-![](https://i.imgur.com/TyHhbTG.jpg)
 ![](https://i.imgur.com/h1Ftlat.jpg)
+![](https://i.imgur.com/TyHhbTG.jpg)
 
 Next week I have a lot of polishing to do with the code talked about above. I need to put in the proper assets and descriptions for the animals once I get them from Tori. We are ready to integrate the animal interaction code into the environment so that needs to be done next week. The last thing I would like to do is add in some animal sounds when the animals are interacted with.
 
