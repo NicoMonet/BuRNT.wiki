@@ -147,3 +147,23 @@ A lot of design work was completed. We were able to find some well fitting music
 Initial design (subject to change) of the logbook UI, also includes image of frog animal. All other drawings will follow similar style 
 
 ![](https://github.com/torihii/Photos/blob/master/logbook1.png)
+
+
+# Milestone #10
+
+**Overview**
+The team continued to push out work to complete the project. All animals are completed, textured and brought into the environment. The log book design is complete and is functional on the mobile.  
+
+**Challenges**
+Textures weren't initially working in the environment, we had to re-export the textures as PNGS in an effort to make them work. 
+
+**Successes**
+All animals are completed, including the woodpecker
+
+**Hours Spent**
+4-5 hours were spent this week 
+
+**Media**
+
+![](https://github.com/torihii/Photos/blob/master/bird1.PNG)
+![](https://github.com/torihii/Photos/blob/master/bird2.PNG)
